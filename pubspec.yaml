@@ -1,0 +1,10 @@
+name: courier_mobile
+description: Flutter-style courier delivery mobile client
+version: 0.1.0+1
+environment:
+  sdk: ">=2.17.0 <4.0.0"
+dependencies:
+  flutter:
+    sdk: flutter
+  http: ^0.13.0
+  provider: ^6.0.0
