@@ -7,3 +7,5 @@ void main() {
     expect(find.text('Deliveries'), findsOneWidget);
   });
 }
+
+// coverage note 73
