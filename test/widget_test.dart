@@ -1,0 +1,9 @@
+import 'package:flutter_test/flutter_test.dart';
+import 'package:courier_mobile/app.dart';
+
+void main() {
+  testWidgets('renders app', (tester) async {
+    await tester.pumpWidget(const CourierApp());
+    expect(find.text('Deliveries'), findsOneWidget);
+  });
+}
