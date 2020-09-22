@@ -5,3 +5,5 @@ class RouteService {
 
   Future<void> accept(String routeId) async {}
 }
+
+  Future<void> complete(String routeId) async {}
